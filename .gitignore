@@ -5,3 +5,5 @@ logs/
 .data/
 .DS_Store
 .env
+data/raw/
+models/
